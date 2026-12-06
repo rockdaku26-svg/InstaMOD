@@ -1,27 +1,34 @@
 # InstaMOD
 
-An independent Android customization companion built with Kotlin and Jetpack Compose. It does not modify, redistribute, or impersonate the official Instagram app, use private APIs, or bypass platform security.
+InstaMOD is an independent Android companion for people who use Instagram. It provides quick access to the official Instagram app and Android-side utilities where Android and the relevant apps provide supported interfaces.
 
-## Planned features
-- 50+ theme presets, including true AMOLED black
-- Custom fonts and launcher icon options
-- App lock with Android biometric authentication
-- Privacy dashboard for this app's own settings and permissions
-- Media manager for user-owned or authorized media
-- Download manager for direct, permitted media sources
-- Notification customization for InstaMOD notifications
-- Motion and animation preferences
-- Encrypted backup and restore for InstaMOD settings
+## What it currently does
+- Launches the official Instagram app if installed, or opens Instagram's website
+- Offers an AMOLED-black appearance setting for the InstaMOD companion only
+- Links to Instagram's Help Center
+- Explains the boundaries of supported integration
 
-## Architecture
-- UI: Jetpack Compose + Material 3
-- Preferences: DataStore
-- Security: AndroidX Biometric + Android Keystore
-- Media: Storage Access Framework and Android DownloadManager where appropriate
-- CI: GitHub Actions
+## Important limitations
+InstaMOD does not modify Instagram's APK, inject code into Instagram, access private Instagram APIs, or bypass platform security. It cannot independently change Instagram's internal fonts, themes, screens, or private settings. Use Instagram's own in-app settings for controls that belong to Instagram.
+
+## Planned companion features
+- Android share-sheet utilities for user-selected content
+- Media organization for files the user owns or is authorized to use
+- Local companion preferences and optional backup
+- A clear privacy and permissions screen
+
+Any future download or media feature will be limited to content and sources the user is authorized to access. Feature descriptions will only be marked complete after implementation and testing.
+
+## Tech
+- Kotlin
+- Jetpack Compose
+- Material 3
+- Android Gradle Plugin
+- GitHub Actions CI
 
 ## Build
-Open in Android Studio with JDK 17 and run `gradle assembleDebug`.
+Open the project in Android Studio with JDK 17 and run:
 
-## Status
-Initial project blueprint. Feature implementations and device testing are pending. UI placeholders are not represented as working security or downloading functionality.
+```bash
+gradle assembleDebug
+```
